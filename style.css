@@ -1,0 +1,66 @@
+body {
+    background-image: url(maria-camila-tobon-dhqFwC9oNq8-unsplash.jpg);
+    background: linear-gradient(rgba(62, 39, 35, 0.6), rgba(62, 39, 35, 0.6)),
+  url('maria-camila-tobon-dhqFwC9oNq8-unsplash.jpg');
+    font-family: sans-serif, Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+h1, h2, p {
+    text-align: center;
+}
+h1 {
+    font-size: 40px;
+
+}
+h2 {
+    font-size: 30px;
+}
+.menu {
+    width: 80%;
+    background-color: #A1887F;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    max-width: 500px;
+}
+.item p {
+    font-size: 15px;
+    display: inline-block;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.item {
+    display: flex;
+    justify-content: space-between;
+}
+h1, h2 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+hr {
+    height: 2px;
+    background-color: brown;
+    border-color: brown;
+}
+/* Footer styles */
+footer {
+    font-size: 14px;
+
+}
+address {
+    font-size: normal;
+}
+.address {
+    margin-bottom: 5px;
+}
+a {
+    color: black;
+}
+a:visited {
+    color: rgba(241, 239, 237, 0.164);
+}
+a:active {
+    color: blue;
+}
+a:hover {
+    color: brown;
+}
